@@ -1,0 +1,21 @@
+Reequilibrage,Modele,Rappel,Precision,F1,ROC_AUC
+Aucun,XGBoost,0.877,0.938,0.906,0.994
+SMOTE,XGBoost,0.871,0.931,0.9,0.993
+RUS,XGBoost,0.942,0.841,0.888,0.991
+SMOTE,Forêt aléatoire,0.831,0.922,0.874,0.99
+SMOTEENN,XGBoost,0.905,0.84,0.871,0.988
+RUS,Forêt aléatoire,0.954,0.795,0.867,0.99
+Aucun,Forêt aléatoire,0.782,0.966,0.864,0.991
+SMOTEENN,Forêt aléatoire,0.895,0.778,0.833,0.983
+SMOTE,SVM,0.834,0.774,0.803,0.966
+Aucun,Arbre de décision,0.735,0.879,0.801,0.945
+Aucun,SVM,0.686,0.91,0.782,0.967
+SMOTE,Arbre de décision,0.849,0.69,0.761,0.951
+SMOTEENN,SVM,0.895,0.661,0.761,0.965
+RUS,SVM,0.886,0.652,0.751,0.964
+RUS,Arbre de décision,0.84,0.669,0.745,0.941
+SMOTEENN,Arbre de décision,0.865,0.619,0.721,0.936
+Aucun,Régression logistique,0.56,0.805,0.661,0.913
+SMOTE,Régression logistique,0.794,0.531,0.636,0.913
+RUS,Régression logistique,0.809,0.523,0.635,0.915
+SMOTEENN,Régression logistique,0.837,0.483,0.613,0.914
