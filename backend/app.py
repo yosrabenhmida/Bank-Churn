@@ -6,7 +6,10 @@ from flask import Flask, jsonify, request
 from flask_cors import CORS
 
 app = Flask(__name__)
-CORS(app)  # autorise React (localhost:5173) à appeler l'API
+CORS(app, origins=[
+    "https://bankchurn-tau.vercel.app",
+    "http://localhost:5173",
+])  # autorise React (localhost:5173) à appeler l'API
 
 model = joblib.load("model/model.joblib")
 with open("model/defaults.json", encoding="utf-8") as f:
