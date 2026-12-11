@@ -31,6 +31,12 @@ npm install
 npm run dev                   # site sur http://localhost:5173
 ```
 
+## Déploiement
+
+- Backend Flask déployé sur Render (gunicorn)
+- Frontend React déployé sur Vercel
+- Le frontend appelle l'API via la variable d'environnement `VITE_API_URL`
+
 ## Performance du modèle (jeu de test)
 
 Rappel 0.877 · Précision 0.938 · F1 0.906 · ROC-AUC 0.994
