@@ -93,9 +93,9 @@ export default function Prediction() {
     setError("");
     try {
       const { data } = await axios.post(
-        "http://localhost:5000/api/predict",
-        form,
-      );
+  `${import.meta.env.VITE_API_URL}/api/predict`,
+  form,
+);
       navigate("/resultats", { state: { result: data, input: form } });
     } catch {
       setError(

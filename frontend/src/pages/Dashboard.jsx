@@ -47,7 +47,7 @@ export default function Dashboard() {
 
   useEffect(() => {
     axios
-      .get("http://localhost:5000/api/stats")
+      .get(`${import.meta.env.VITE_API_URL}/api/stats`)
       .then((r) => setStats(r.data))
       .catch(() => setError("Impossible de joindre l'API."));
   }, []);
